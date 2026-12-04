@@ -375,6 +375,28 @@ body {
         background-color: white;
     }
 
+    /* date pickers styled to match the white rounded fields */
+    .date-input {
+        position: relative;
+        border: none;
+        border-radius: 10px;
+        background-color: white;
+        padding: 2px 8px;
+        font: inherit;
+        cursor: pointer;
+    }
+
+    /* make the whole field open the picker (Chrome/Edge/Safari),
+       using the white calendar icon beside it instead of the native one */
+    .date-input::-webkit-calendar-picker-indicator {
+        position: absolute;
+        inset: 0;
+        width: auto;
+        height: auto;
+        opacity: 0;
+        cursor: pointer;
+    }
+
     .fields-container {
         display: flex;
         justify-content:

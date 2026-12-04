@@ -26,16 +26,10 @@
             <h1>Snapdragon Inn</h1>
 
             <div id="check-form" class="check-form-container">
-                <form id="avail-check-form"
-                    action="https://www.hotelsone.com/baltimore-hotels-us/hotel-ulysses-a-member-of-design-hotels.html"
-                    class="avail-check-form">
-                    <input type="hidden" name="q" value="">
-                    <input type="hidden" name="frm" value="9">
-                    <input type="hidden" name="dsts" value="">
-                    <input type="hidden" name="wa" value="0">
+                <form id="avail-check-form" class="avail-check-form" onsubmit="return false;">
                     <div class="fields-container">
                         <div class="field-group field-group-dates">
-                            <label>Check-in date:</label>
+                            <label for="checkin-date">Check-in date:</label>
                             <div class="date-text-wrap">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="white"
                                     class="bi bi-calendar-event" viewBox="0 0 16 16">
@@ -44,12 +38,11 @@
                                     <path
                                         d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z" />
                                 </svg>
-                                <button type="button" class="checkin-text">
-                                    Fri 1 May</button>
+                                <input type="date" id="checkin-date" name="checkin" class="date-input">
                             </div>
                         </div>
                         <div class="field-group field-group-dates field-group-checkout">
-                            <label>Check-out date:</label>
+                            <label for="checkout-date">Check-out date:</label>
                             <div class="date-text-wrap">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="white"
                                     class="bi bi-calendar-event" viewBox="0 0 16 16">
@@ -58,8 +51,7 @@
                                     <path
                                         d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z" />
                                 </svg>
-                                <button type="button" class="checkout-text">
-                                    Sat 2 May</button>
+                                <input type="date" id="checkout-date" name="checkout" class="date-input">
                             </div>
                         </div>
                         <div class="field-group-btn">
